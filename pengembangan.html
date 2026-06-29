@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id" class="scrollable-page">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Modul Pengembangan — Ular Tangga Koperasi</title>
+		<link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body class="pengembangan-page">
+		<div class="wrap">
+			<div class="hero">
+				<div class="hero-left">
+					<span class="hero-logo">🏛️</span>
+					<div>
+						<p class="eyebrow">Media Edukasi · Hackathon Koperasi</p>
+						<h1>Ular Tangga <em>Koperasi</em></h1>
+					</div>
+				</div>
+				<div class="hero-right">
+					<span class="badge" id="modeBadge">PENGEMBANGAN</span>
+					<nav class="top-nav">
+						<a href="index.html">Papan Utama</a>
+						<a href="wawasan.html">Materi Wawasan</a>
+						<a href="about.html">Tentang</a>
+						<a href="pengembangan.html" class="active">Pengembangan</a>
+					</nav>
+				</div>
+			</div>
+
+			<div
+				class="panel"
+				style="max-width: 700px; margin: 30px auto; line-height: 1.6"
+			>
+				<h2
+					style="
+						color: var(--accent-gold);
+						border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+						padding-bottom: 8px;
+					"
+				>
+					🚀 Status Pengembangan & Rencana Fitur
+				</h2>
+
+				<p style="font-size: 13.5px; color: var(--cream); margin-bottom: 20px">
+					Kami telah mengembangkan prototipe dasar dan membangun beberapa modul
+					utama untuk mensimulasikan gamifikasi sistem manajemen Koperasi Desa
+					secara interaktif.
+				</p>
+
+				<h3
+					style="
+						color: var(--accent-leaf);
+						font-size: 15px;
+						margin-bottom: 10px;
+					"
+				>
+					✅ Telah Diimplementasikan (v1.0)
+				</h3>
+				<ul
+					style="
+						color: var(--cream);
+						font-size: 13px;
+						line-height: 1.8;
+						padding-left: 20px;
+						list-style-type: &quot;✓ &quot;;
+					"
+				>
+					<li>
+						<b>Integrasi Database Lokal (LocalStorage):</b> Menyimpan data
+						historis pemenang dan rekor SHU tertinggi secara permanen di browser
+						web. Menampilkan 5 besar rekor di Papan Rekor Peringkat SHU utama.
+					</li>
+					<li>
+						<b>Simulasi Finansial Buku Rekening Anggota:</b> Mengubah skor angka
+						sederhana menjadi visualisasi Buku Rekening Simkopdes yang mendalam.
+						Anggota menyetor Simpanan Pokok di awal, membayar Simpanan Wajib
+						rutin di setiap langkah, menabung Simpanan Sukarela dari hasil
+						kuis/materi, dan melacak kewajiban pinjaman darurat.
+					</li>
+					<li>
+						<b>Pemisahan Dataset Mandiri:</b> Memisahkan bank soal kuis dan data
+						wawasan ke dalam file <code>dataset.js</code> demi kemudahan
+						pembaruan konten dan integrasi masa depan.
+					</li>
+					<li>
+						<b>Pustaka Efek Suara Sintetis WAV:</b> Menyintesis 6 efek suara
+						interaktif (dice roll, naik tangga, turun ular, benar, salah,
+						menang) langsung di folder aset proyek.
+					</li>
+				</ul>
+
+				<h3
+					style="
+						color: var(--accent-gold-soft);
+						font-size: 15px;
+						margin-top: 24px;
+						margin-bottom: 10px;
+					"
+				>
+					⏳ Rencana Pengembangan Tahap Selanjutnya (v2.0)
+				</h3>
+				<ul
+					style="
+						color: var(--cream-dim);
+						font-size: 13px;
+						line-height: 1.8;
+						padding-left: 20px;
+						list-style-type: &quot;❑ &quot;;
+					"
+				>
+					<li>
+						<b>Mode Multiplayer Online (Socket.io):</b> Memungkinkan anggota
+						desa bermain bersama di gawai (device) masing-masing secara
+						real-time.
+					</li>
+					<li>
+						<b>Koneksi API Bank Soal Kemenkop-UKM:</b> Menghubungkan bank soal
+						secara dinamis dengan API resmi Kementrian Koperasi untuk memuat
+						pertanyaan regulasi terbaru.
+					</li>
+				</ul>
+			</div>
+
+			<footer class="credit">
+				PROTOTIPE EDUKASI KOPERASI · 2026 · MEDIA PEMBELAJARAN INTERAKTIF
+			</footer>
+		</div>
+	</body>
+</html>
